@@ -4,8 +4,16 @@ A responsive clothing store frontend built with React, TypeScript, Vite and Tail
 
 **Live demo:** https://glado-cloths.vercel.app
 
-<!-- Add 3-4 screenshots here: home, product page, cart, mobile view -->
-<!-- ![Home page](./screenshots/home.png) -->
+## Screenshots
+
+<p>
+  <img src="./screenshots/home.jpg" width="48%" alt="Home page" />
+  <img src="./screenshots/shop.png" width="48%" alt="Shop page" />
+</p>
+<p>
+  <img src="./screenshots/cart.png" width="48%" alt="Cart" />
+  <img src="./screenshots/mobile.png" width="22%" alt="Mobile view" />
+</p>
 
 ## Features
 
