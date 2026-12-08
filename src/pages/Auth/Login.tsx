@@ -68,6 +68,10 @@ function Login() {
                         />
                     </div>
 
+                    <p className="text-xs text-gray-500">
+                        This is a demo store. Please don't use a real password.
+                    </p>
+
                     {error && (
                         <p role="alert" className="text-sm text-red-600">
                             {error}
