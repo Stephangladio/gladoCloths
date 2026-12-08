@@ -15,6 +15,11 @@ The React Compiler is not enabled on this template because of its impact on dev 
 
 If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
 
+## Known limitations
+- Authentication is a frontend-only demo. Accounts are stored in the browser's
+  LocalStorage and passwords are not secured. Do not enter a real password.
+- Orders, cart and wishlist are also stored in LocalStorage (no backend yet).
+
 ```js
 export default defineConfig([
   globalIgnores(['dist']),

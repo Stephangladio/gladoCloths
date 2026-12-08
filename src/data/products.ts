@@ -1,12 +1,5 @@
 import type { Product } from "../types/product";
 
-import menTshirtImage from "../../public/images/products/men-tshirt.png";
-import womenShirtImage from "../../public/images/products/women-tshirt.png";
-import menTrousersImage from "../../public/images/products/men-trousers.png";
-import womenDressImage from "../../public/images/products/women-dress.png";
-import menJacketImage from "../../public/images/products/men-jacket.png";
-import womenTopImage from "../../public/images/products/women-top.png";
-
 export const products: Product[] = [
     {
         id: 1,
@@ -14,7 +7,7 @@ export const products: Product[] = [
         description: "A comfortable cotton T-shirt for everyday wear.",
         price: 899,
         oldPrice: 1199,
-        image: menTshirtImage,
+        image: "images/products/men-tshirt.png",
         category: "men",
         subCategory: "t-shirts",
         rating: 4.5,
@@ -27,7 +20,7 @@ export const products: Product[] = [
         description: "A relaxed-fit shirt with a timeless look.",
         price: 1299,
         oldPrice: 1599,
-        image: womenShirtImage,
+        image: "images/products/women-tshirt.png",
         category: "women",
         subCategory: "shirts",
         rating: 4.7,
@@ -40,7 +33,7 @@ export const products: Product[] = [
         description: "Versatile trousers designed for everyday comfort.",
         price: 1499,
         oldPrice: 1899,
-        image: menTrousersImage,
+        image: "images/products/men-trousers.png",
         category: "men",
         subCategory: "trousers",
         rating: 4.4,
@@ -53,7 +46,7 @@ export const products: Product[] = [
         description: "A lightweight dress with a simple silhouette.",
         price: 1799,
         oldPrice: 2199,
-        image: womenDressImage,
+        image: "images/products/women-dress.png",
         category: "women",
         subCategory: "dresses",
         rating: 4.8,
@@ -65,7 +58,7 @@ export const products: Product[] = [
         title: "Casual Denim Jacket",
         description: "A classic denim jacket for casual styling.",
         price: 1999,
-        image: menJacketImage,
+        image: "images/products/men-jacket.png",
         category: "men",
         subCategory: "jackets",
         rating: 4.6,
@@ -78,7 +71,7 @@ export const products: Product[] = [
         description: "A soft knit top for effortless everyday outfits.",
         price: 999,
         oldPrice: 1299,
-        image: womenTopImage,
+        image: "images/products/women-top.png",
         category: "women",
         subCategory: "tops",
         rating: 4.5,

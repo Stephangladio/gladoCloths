@@ -1,17 +1,15 @@
 import { Link } from "react-router-dom";
-import menImage from "../../../public/images/categories/men.png";
-import womenImage from "../../../public/images/categories/women.png";
 
 const categories = [
     {
         title: "MEN",
-        image: menImage,
+        image: "images/categories/men.png",
         link: "/men",
         description: "Explore everyday essentials for men.",
     },
     {
         title: "WOMEN",
-        image: womenImage,
+        image: "images/categories/women.png",
         link: "/women",
         description: "Discover your everyday style.",
     },
